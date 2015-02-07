@@ -1,5 +1,11 @@
 **All functions in `cmds.go` should be called via main.go's main()'s primary game loop's case structure.**
 
+
+    func load()
+
+load currently does _nothing_, it is a \<WIP\>.
+
+
     func save()(whoops bool)
 
 save - currently - takes no inputs, and will return a bool that is true if:
