@@ -1,3 +1,5 @@
+**The `"svi"` package is provided by `svi.go` which should be `go install`'ed independently at compile-time. The `"svi"` package is intended to be portable within Tech Club Go programs and its encouraged therewithin or the addition thereto should be strongly considered if expansion of `svi.go`'s use and content are desired (which it should be).**
+
     func Filereader(filename string)(lines []string, success int)
 
 Filereader will take the name of a file, read it into memory, then split the contents by line, placing the now-divided file into a string array ([]string) and returning it, plus an integer that equals 0 on success and 1 on failure (to open/read the file).
